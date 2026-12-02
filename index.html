@@ -51,6 +51,12 @@
     .service-link { display: block; color: #54e6fa; text-decoration: none; transition: border-color .2s, transform .2s; }
     .service-link h3 { text-decoration: underline; text-underline-offset: 5px; }
     .service-link:hover { border-color: #e22cab; transform: translateY(-3px); }
+    .product-group + .product-group { margin-top: 34px; }
+    .product-group h3 { margin: 0 0 10px; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px; }
+    .product-card { overflow: hidden; padding: 0; }
+    .product-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+    .product-card span { display: block; padding: 14px 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
     main { padding-bottom: 70px; }
     footer { border-top: 1px solid #22303c; background: #080b10; padding: 28px 24px; color: var(--text-muted); font-size: .85rem; }
     .footer-inner { max-width: 1072px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
@@ -104,20 +110,20 @@
       <h2 id="services-heading">Our Services</h2>
       <div class="service-grid">
 
-      <div class="card">
+      <a href="/business-automation" class="card service-link">
         <h3>AI Automation Systems</h3>
         <p>Custom workflows and automation tools designed to eliminate manual tasks and help your business scale.</p>
-      </div>
+      </a>
 
       <a href="/business-automation" class="card service-link">
         <h3>Business Automation</h3>
         <p>Automate repetitive tasks, streamline workflows, and improve productivity with customized AI-powered business automation solutions.</p>
       </a>
 
-      <div class="card">
-        <h3>Digital Artwork & Branding</h3>
+      <a href="#digital-art" class="card service-link">
+        <h3>Digital Artwork &amp; Branding</h3>
         <p>High‑quality AI‑generated artwork, branding assets, and digital visuals for creators and business owners.</p>
-      </div>
+      </a>
 
       <a href="/ai-video-spokespersons" class="card service-link">
         <h3>AI Video Spokespersons</h3>
@@ -129,25 +135,57 @@
         <p>Grow your business with automated email campaigns, personalized customer communication, and intelligent follow-up systems.</p>
       </a>
 
-      <div class="card">
+      <a href="/contact#consultation-heading" class="card service-link">
         <h3>Custom Digital Products</h3>
         <p>Workbooks, templates, guides, and digital tools crafted to help entrepreneurs grow faster and work smarter.</p>
-      </div>
+        <p>Contact us about custom digital products.</p>
+      </a>
       </div>
     </section>
 
     <section class="section" id="shop" aria-labelledby="shop-heading">
       <h2 id="shop-heading">Shop FabGlow</h2>
-      <div class="service-grid">
-        <a href="https://fabglow-ai.lovable.app/#art" class="card service-link">
-          <h3>AI Digital Art</h3>
-          <p>Browse original FabGlow digital artwork in our gallery.</p>
-        </a>
-        <a href="https://fabglow-ai.lovable.app/amazon" class="card service-link">
-          <h3>Amazon Products</h3>
-          <p>Browse our curated collection of tech and accessories. As an Amazon Associate, FabGlow earns from qualifying purchases.</p>
-        </a>
-      </div>
+      <section class="product-group" id="digital-art" aria-labelledby="art-heading">
+        <h3 id="art-heading">AI Digital Art</h3>
+        <div class="product-grid">
+          <a href="https://fabglow-ai.lovable.app/art/art-1" class="card service-link product-card">
+            <img src="https://fabglow-ai.lovable.app/assets/art-1-BRHDw-fB.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Neon Flow</span>
+          </a>
+          <a href="https://fabglow-ai.lovable.app/art/art-2" class="card service-link product-card">
+            <img src="https://fabglow-ai.lovable.app/assets/art-2-CLtvTKrb.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Cyber Portrait</span>
+          </a>
+          <a href="https://fabglow-ai.lovable.app/art/art-3" class="card service-link product-card">
+            <img src="https://fabglow-ai.lovable.app/assets/art-3-CzHkBJB0.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Cosmic Grid</span>
+          </a>
+        </div>
+        <p><a href="https://fabglow-ai.lovable.app/#art">Browse the digital art gallery</a></p>
+      </section>
+      <section class="product-group" id="amazon-products" aria-labelledby="amazon-heading">
+        <h3 id="amazon-heading">Amazon Products</h3>
+        <p>As an Amazon Associate, FabGlow earns from qualifying purchases.</p>
+        <div class="product-grid">
+          <a href="https://www.amazon.com/Sony-WH-1000XM5-Canceling-Wireless-Headphones/dp/B09Z2QYYD1?tag=3f7e280b-20" class="card service-link product-card" rel="sponsored">
+            <img src="https://fabglow-ai.lovable.app/assets/amazon-1-DXoRbHOg.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Sony WH-1000XM5 Noise-Cancelling Headphones</span>
+          </a>
+          <a href="https://www.amazon.com/Lepro-TB1-Addressable-Christmas-Generated/dp/B0DDXD8BMQ?tag=3f7e280b-20" class="card service-link product-card" rel="sponsored">
+            <img src="https://fabglow-ai.lovable.app/assets/amazon-2-BPzMV4KA.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Lepro AI Smart Desk Lamp RGB LED</span>
+          </a>
+          <a href="https://www.amazon.com/dp/B016XTADG2?tag=3f7e280b-20" class="card service-link product-card" rel="sponsored">
+            <img src="https://fabglow-ai.lovable.app/assets/amazon-3-CfE4sJi4.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Anker Soundcore 2 Portable Bluetooth Speaker</span>
+          </a>
+          <a href="https://www.amazon.com/Amazfit-Fitness-Exercise-Bluetooth-Calling/dp/B0C7GJN1NC?tag=3f7e280b-20" class="card service-link product-card" rel="sponsored">
+            <img src="https://fabglow-ai.lovable.app/assets/amazon-4-CPYN4kR_.jpg" alt="" width="512" height="512" loading="lazy" />
+            <span>Amazfit Active AI Fitness Smart Watch</span>
+          </a>
+        </div>
+        <p><a href="https://fabglow-ai.lovable.app/amazon">Browse all Amazon products</a></p>
+      </section>
     </section>
 
     <section class="section">
